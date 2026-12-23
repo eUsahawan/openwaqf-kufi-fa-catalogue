@@ -1,0 +1,12 @@
+# Live blind-test material: answer keys must never be committed
+pipeline/inst-reading-test/
+**/KEY-*.md
+**/KEY-*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Local sync metadata
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
