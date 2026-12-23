@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01",
+    "file": "q01.png",
+    "reading": "فاطمة",
+    "style": "negative"
+  },
+  {
+    "id": "q02",
+    "file": "q02.png",
+    "reading": "وقف",
+    "style": "fourfold"
+  },
+  {
+    "id": "q03",
+    "file": "q03.png",
+    "reading": "حسن",
+    "style": "negative"
+  },
+  {
+    "id": "q04",
+    "file": "q04.png",
+    "reading": "رحمن",
+    "style": "hexagon"
+  },
+  {
+    "id": "q05",
+    "file": "q05.png",
+    "reading": "نور",
+    "style": "hexagon"
+  },
+  {
+    "id": "q06",
+    "file": "q06.png",
+    "reading": "محمد",
+    "style": "fourfold"
+  },
+  {
+    "id": "q07",
+    "file": "q07.png",
+    "reading": "نور",
+    "style": "fourfold"
+  },
+  {
+    "id": "q08",
+    "file": "q08.png",
+    "reading": "حسين",
+    "style": "hexagon"
+  },
+  {
+    "id": "q09",
+    "file": "q09.png",
+    "reading": "يونس",
+    "style": "negative"
+  },
+  {
+    "id": "q10",
+    "file": "q10.png",
+    "reading": "حسين",
+    "style": "fourfold"
+  }
+]

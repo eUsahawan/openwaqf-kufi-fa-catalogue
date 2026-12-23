@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01",
+    "file": "q01.png",
+    "reading": "قمر",
+    "style": "fourfold"
+  },
+  {
+    "id": "q02",
+    "file": "q02.png",
+    "reading": "فجر",
+    "style": "fourfold"
+  },
+  {
+    "id": "q03",
+    "file": "q03.png",
+    "reading": "خالد",
+    "style": "fourfold"
+  },
+  {
+    "id": "q04",
+    "file": "q04.png",
+    "reading": "شمس",
+    "style": "fourfold"
+  },
+  {
+    "id": "q05",
+    "file": "q05.png",
+    "reading": "قفص",
+    "style": "fourfold"
+  },
+  {
+    "id": "q06",
+    "file": "q06.png",
+    "reading": "صبر",
+    "style": "fourfold"
+  },
+  {
+    "id": "q07",
+    "file": "q07.png",
+    "reading": "عثمان",
+    "style": "fourfold"
+  },
+  {
+    "id": "q08",
+    "file": "q08.png",
+    "reading": "زيدون",
+    "style": "fourfold"
+  },
+  {
+    "id": "q09",
+    "file": "q09.png",
+    "reading": "بستان",
+    "style": "fourfold"
+  },
+  {
+    "id": "q10",
+    "file": "q10.png",
+    "reading": "وردان",
+    "style": "fourfold"
+  }
+]

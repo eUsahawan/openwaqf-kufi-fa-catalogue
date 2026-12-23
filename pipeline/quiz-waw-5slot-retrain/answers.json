@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q01",
+    "file": "q01.png",
+    "reading": "مكتبة",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q02",
+    "file": "q02.png",
+    "reading": "رمضان",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q03",
+    "file": "q03.png",
+    "reading": "سفينة",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q04",
+    "file": "q04.png",
+    "reading": "مدارس",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q05",
+    "file": "q05.png",
+    "reading": "ورود",
+    "style": "fourfold",
+    "slots": 4
+  },
+  {
+    "id": "q06",
+    "file": "q06.png",
+    "reading": "ديوان",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q07",
+    "file": "q07.png",
+    "reading": "عنوان",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q08",
+    "file": "q08.png",
+    "reading": "موزون",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q09",
+    "file": "q09.png",
+    "reading": "نومان",
+    "style": "fourfold",
+    "slots": 5
+  },
+  {
+    "id": "q10",
+    "file": "q10.png",
+    "reading": "حديقة",
+    "style": "fourfold",
+    "slots": 5
+  }
+]

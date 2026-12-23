@@ -1,0 +1,62 @@
+[
+  {
+    "file": "drill01a-حسن.png",
+    "reading": "حسن",
+    "pair": 1,
+    "rule": "final ن = ONE huruf: tall U-bowl walls + 1 dot above, in ONE 6-module slot. حسنا has an EXTRA slot left of ن with a central ا column."
+  },
+  {
+    "file": "drill01b-حسنا.png",
+    "reading": "حسنا",
+    "pair": 1,
+    "rule": "final ن = ONE huruf: tall U-bowl walls + 1 dot above, in ONE 6-module slot. حسنا has an EXTRA slot left of ن with a central ا column."
+  },
+  {
+    "file": "drill02a-حسين.png",
+    "reading": "حسين",
+    "pair": 2,
+    "rule": "same: count slots right-to-left; extra ا = extra slot, not the ن bowl wall."
+  },
+  {
+    "file": "drill02b-حسينا.png",
+    "reading": "حسينا",
+    "pair": 2,
+    "rule": "same: count slots right-to-left; extra ا = extra slot, not the ن bowl wall."
+  },
+  {
+    "file": "drill03a-نور.png",
+    "reading": "نور",
+    "pair": 3,
+    "rule": "و = loop + tail down-RIGHT offset below loop, NO centre stem, non-joining gap after it. م = loop + CENTRE stem below loop."
+  },
+  {
+    "file": "drill03b-نمر.png",
+    "reading": "نمر",
+    "pair": 3,
+    "rule": "و = loop + tail down-RIGHT offset below loop, NO centre stem, non-joining gap after it. م = loop + CENTRE stem below loop."
+  },
+  {
+    "file": "drill04a-رحمن.png",
+    "reading": "رحمن",
+    "pair": 4,
+    "rule": "initial ر is small/low (rows 3-5 only): arc head + tail, dotless (ز has dot above), non-joining. Count the rightmost slot; do not drop it."
+  },
+  {
+    "file": "drill04b-حمن.png",
+    "reading": "حمن",
+    "pair": 4,
+    "rule": "initial ر is small/low (rows 3-5 only): arc head + tail, dotless (ز has dot above), non-joining. Count the rightmost slot; do not drop it."
+  },
+  {
+    "file": "drill05a-نور.png",
+    "reading": "نور",
+    "pair": 5,
+    "rule": "final ر = small low arc+tail at leftmost slot; final ن = tall U-bowl + 1 dot above. Height + dot decide."
+  },
+  {
+    "file": "drill05b-نون.png",
+    "reading": "نون",
+    "pair": 5,
+    "rule": "final ر = small low arc+tail at leftmost slot; final ن = tall U-bowl + 1 dot above. Height + dot decide."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q01",
+    "answer": "قمر",
+    "confidence": 80,
+    "slots": 3,
+    "dots": "slot1 2 above; slot2 0/0 centre stem; slot3 0/0",
+    "huruf": "ق م ر"
+  },
+  {
+    "id": "q02",
+    "answer": "غبر",
+    "confidence": 60,
+    "slots": 3,
+    "dots": "slot1 1 above; slot2 1 below; slot3 0/0",
+    "huruf": "غ ب ر"
+  },
+  {
+    "id": "q03",
+    "answer": "خالد",
+    "confidence": 75,
+    "slots": 4,
+    "dots": "slot1 1 above; rest 0/0",
+    "huruf": "خ ا ل د"
+  },
+  {
+    "id": "q04",
+    "answer": "شمس",
+    "confidence": 85,
+    "slots": 3,
+    "dots": "slot1 3 above; rest 0/0",
+    "huruf": "ش م س"
+  },
+  {
+    "id": "q05",
+    "answer": "قفص",
+    "confidence": 65,
+    "slots": 3,
+    "dots": "slot1 2 above; slot2 1 above; slot3 0/0",
+    "huruf": "ق ف ص"
+  },
+  {
+    "id": "q06",
+    "answer": "عبر",
+    "confidence": 70,
+    "slots": 3,
+    "dots": "slot1 0/0; slot2 1 below; slot3 0/0",
+    "huruf": "ع ب ر"
+  },
+  {
+    "id": "q07",
+    "answer": "عثمان",
+    "confidence": 80,
+    "slots": 5,
+    "dots": "slot2 3 above; slot5 1 above; rest 0/0",
+    "huruf": "ع ث م ا ن"
+  },
+  {
+    "id": "q08",
+    "answer": "cannot read reliably",
+    "confidence": 40,
+    "slots": 4,
+    "dots": "slot1 1 above; slot2 2 below; slot3 0/0; slot4 1 above",
+    "huruf": "ز/ذ ي م ن (unresolved)"
+  },
+  {
+    "id": "q09",
+    "answer": "cannot read reliably",
+    "confidence": 35,
+    "slots": 4,
+    "dots": "teeth segment 2 above; final 1 above",
+    "huruf": "ر/د? س? ا ن (segmentation uncertain)"
+  },
+  {
+    "id": "q10",
+    "answer": "cannot read reliably",
+    "confidence": 40,
+    "slots": 5,
+    "dots": "slot2 1 below; slot5 1 above; rest 0/0",
+    "huruf": "م ب/ر د ا ن (unresolved)"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "file": "drill01a-وردان.png",
+    "reading": "وردان",
+    "slots": 5,
+    "pair": 1,
+    "rule": "initial slot: و loop bottom cell is OFFSET right (tail), no centre stem; م loop bottom cell is CENTRE stem. Both 5 slots - count slots first, then check bottom cell of slot 1 (rightmost)."
+  },
+  {
+    "file": "drill01b-مردان.png",
+    "reading": "مردان",
+    "slots": 5,
+    "pair": 1,
+    "rule": "initial slot: و loop bottom cell is OFFSET right (tail), no centre stem; م loop bottom cell is CENTRE stem. Both 5 slots - count slots first, then check bottom cell of slot 1 (rightmost)."
+  },
+  {
+    "file": "drill02a-زيدون.png",
+    "reading": "زيدون",
+    "slots": 5,
+    "pair": 2,
+    "rule": "د+و adjacency: و is its OWN slot after د (5 slots total), tail offset right, non-joining gap after و. زيدمن slot 4 is م: centre stem. Do not merge د+و into one slot."
+  },
+  {
+    "file": "drill02b-زيدمن.png",
+    "reading": "زيدمن",
+    "slots": 5,
+    "pair": 2,
+    "rule": "د+و adjacency: و is its OWN slot after د (5 slots total), tail offset right, non-joining gap after و. زيدمن slot 4 is م: centre stem. Do not merge د+و into one slot."
+  },
+  {
+    "file": "drill03a-سودان.png",
+    "reading": "سودان",
+    "slots": 5,
+    "pair": 3,
+    "rule": "medial و after س: own slot, offset tail, gap after it before د. Medial م: centre stem directly under loop."
+  },
+  {
+    "file": "drill03b-سمدان.png",
+    "reading": "سمدان",
+    "slots": 5,
+    "pair": 3,
+    "rule": "medial و after س: own slot, offset tail, gap after it before د. Medial م: centre stem directly under loop."
+  },
+  {
+    "file": "drill04a-موسم.png",
+    "reading": "موسم",
+    "slots": 4,
+    "pair": 4,
+    "rule": "same frame, slot 1 flips: م centre stem vs و offset tail; slot 2 و and slot 4 م in موسم - check EVERY loop slot's bottom cell, do not copy slot 1's verdict to other loops."
+  },
+  {
+    "file": "drill04b-ووسم.png",
+    "reading": "ووسم",
+    "slots": 4,
+    "pair": 4,
+    "rule": "same frame, slot 1 flips: م centre stem vs و offset tail; slot 2 و and slot 4 م in موسم - check EVERY loop slot's bottom cell, do not copy slot 1's verdict to other loops."
+  },
+  {
+    "file": "drill05a-بستان.png",
+    "reading": "بستان",
+    "slots": 5,
+    "pair": 5,
+    "rule": "5 vs 4 slots: final ن is a whole extra slot (tall U-bowl + 1 dot above) left of ا. Count 6-module slots right-to-left BEFORE naming."
+  },
+  {
+    "file": "drill05b-بستا.png",
+    "reading": "بستا",
+    "slots": 4,
+    "pair": 5,
+    "rule": "5 vs 4 slots: final ن is a whole extra slot (tall U-bowl + 1 dot above) left of ا. Count 6-module slots right-to-left BEFORE naming."
+  },
+  {
+    "file": "drill06a-مساجد.png",
+    "reading": "مساجد",
+    "slots": 5,
+    "pair": 6,
+    "rule": "5 vs 4 slots: medial ا is a whole slot (central column) between س and ج. A tall column inside the word = ا slot, not part of neighbours."
+  },
+  {
+    "file": "drill06b-مسجد.png",
+    "reading": "مسجد",
+    "slots": 4,
+    "pair": 6,
+    "rule": "5 vs 4 slots: medial ا is a whole slot (central column) between س and ج. A tall column inside the word = ا slot, not part of neighbours."
+  },
+  {
+    "file": "drill07a-كاتبة.png",
+    "reading": "كاتبة",
+    "slots": 5,
+    "pair": 7,
+    "rule": "5 vs 4 slots: final ة is a whole slot (loop + 2 dots above) left of ب."
+  },
+  {
+    "file": "drill07b-كاتب.png",
+    "reading": "كاتب",
+    "slots": 4,
+    "pair": 7,
+    "rule": "5 vs 4 slots: final ة is a whole slot (loop + 2 dots above) left of ب."
+  },
+  {
+    "file": "drill08a-سلمان.png",
+    "reading": "سلمان",
+    "slots": 5,
+    "pair": 8,
+    "rule": "5 vs 4 slots: م centre-stem loop is slot 3, then ا slot 4, ن slot 5. Long words: mark each slot boundary, inventory dots per slot, assemble last."
+  },
+  {
+    "file": "drill08b-سلما.png",
+    "reading": "سلما",
+    "slots": 4,
+    "pair": 8,
+    "rule": "5 vs 4 slots: م centre-stem loop is slot 3, then ا slot 4, ن slot 5. Long words: mark each slot boundary, inventory dots per slot, assemble last."
+  }
+]

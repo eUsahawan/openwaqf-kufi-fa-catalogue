@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01",
+    "file": "q01.png",
+    "reading": "يونس",
+    "style": "joined"
+  },
+  {
+    "id": "q02",
+    "file": "q02.png",
+    "reading": "رحمن",
+    "style": "joined"
+  },
+  {
+    "id": "q03",
+    "file": "q03.png",
+    "reading": "بسم الله",
+    "style": "packed"
+  },
+  {
+    "id": "q04",
+    "file": "q04.png",
+    "reading": "وقف",
+    "style": "joined"
+  },
+  {
+    "id": "q05",
+    "file": "q05.png",
+    "reading": "رحمن رحيم",
+    "style": "packed"
+  },
+  {
+    "id": "q06",
+    "file": "q06.png",
+    "reading": "سلام عليكم",
+    "style": "packed"
+  },
+  {
+    "id": "q07",
+    "file": "q07.png",
+    "reading": "الله اكبر",
+    "style": "packed"
+  },
+  {
+    "id": "q08",
+    "file": "q08.png",
+    "reading": "علي",
+    "style": "joined"
+  },
+  {
+    "id": "q09",
+    "file": "q09.png",
+    "reading": "حسبنا الله",
+    "style": "packed"
+  },
+  {
+    "id": "q10",
+    "file": "q10.png",
+    "reading": "نور",
+    "style": "joined"
+  }
+]
